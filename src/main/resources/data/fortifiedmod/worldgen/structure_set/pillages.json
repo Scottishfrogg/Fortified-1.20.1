@@ -1,0 +1,17 @@
+{
+  "structures": [
+    { "structure": "fortifiedmod:pillage", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1561720981,
+    "spacing": 32,
+    "separation": 8,
+    "frequency": 0.2,
+    "frequency_reduction_method": "legacy_type_1",
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 10
+    }
+  }
+}

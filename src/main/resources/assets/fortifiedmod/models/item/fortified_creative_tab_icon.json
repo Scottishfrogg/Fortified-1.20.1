@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "fortifiedmod:item/fortified_creative_tab_icon"
+  }
+}

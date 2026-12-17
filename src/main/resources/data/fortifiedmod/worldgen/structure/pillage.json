@@ -1,0 +1,7 @@
+{
+  "type": "fortifiedmod:pillage",
+  "biomes": "#fortifiedmod:has_structure/pillage",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}
